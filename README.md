@@ -70,3 +70,40 @@ vs Shelf Space.
 Part 2 will add a constraint-aware decision agent that selects among these
 Pareto optimal solutions based on business constraints and priorities.
 
+## Part 2: Constraint-Aware Decision Agent (Complete ✓)
+
+### What It Does
+The decision agent takes the Pareto frontier from Phase 1 and applies:
+1. Business constraints to filter for feasible solutions
+2. Heuristic decision logic based on current business context
+3. Transparent explanations of recommendations
+
+### Key Findings
+- Applied 4 business constraints
+- 14 of 37 Pareto optimal solutions were feasible
+- Agent successfully adapted recommendations across 3 different scenarios
+- Final recommendation: Set luxury discount to 0% and standard discount to 20%. This can turn a maximal profit while still achieving a small amount of space. This was done in a worst case scenario high cometivite and urgency enviroment.   
+
+### Agent Features
+- **Input**: Business scenario (priorities, urgency, competitive pressure, etc.)
+- **Output**: Specific decision recommendation with rationale
+- **Explainability**: Plain-language explanation of reasoning
+- **Testability**: Demonstrated across multiple realistic scenarios
+
+### Running the Agent
+1. Complete Phase 1 first (optimization engine)
+2. Run all Phase 2 cells in `optimization_engine.ipynb`
+3. Customize scenarios in Part 2.4 to test different business conditions
+4. Review final recommendation in Part 2.6
+
+### Technologies Used
+- Python (pandas, numpy, matplotlib)
+- Jupyter Notebook
+- Heuristic/rule-based AI
+- Multi-objective optimization
+
+
+### Next Steps
+- Record executive presentation video (Unit 14)
+- Discuss limitations and improvements
+- Present complete system as portfolio piece
