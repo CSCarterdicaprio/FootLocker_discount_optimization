@@ -62,7 +62,7 @@ vs Shelf Space.
 
 ### Running the Analysis
 1. Ensure you have the required packages: `pandas`, `numpy`, `matplotlib`
-2. Open `optimization_engine.ipynb`
+2. Open `AAI400_FinalProject_part1_CarterDiCaprio.ipynb`
 3. Run all cells in order
 4. Outputs will be saved to the `images/` folder
 
